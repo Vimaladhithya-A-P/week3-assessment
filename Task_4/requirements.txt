@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+torch
+transformers>=4.46
+accelerate
+fastapi
+uvicorn
+pydantic>=2
+httpx

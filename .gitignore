@@ -1,0 +1,4 @@
+.env
+__pycache__/
+Task_4/model/
+Task_4/checkpoints/
