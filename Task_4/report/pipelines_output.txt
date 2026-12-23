@@ -1,0 +1,21 @@
+Sentence: The delivery was surprisingly fast!
+tokens: ['[CLS]', 'the', 'delivery', 'was', 'surprisingly', 'fast', '!', '[SEP]']
+input_ids: [101, 1996, 6959, 2001, 10889, 3435, 999, 102]
+attention_mask: [1, 1, 1, 1, 1, 1, 1, 1]
+
+Sentence: I am not happy with the battery.
+tokens: ['[CLS]', 'i', 'am', 'not', 'happy', 'with', 'the', 'battery', '.', '[SEP]']
+input_ids: [101, 1045, 2572, 2025, 3407, 2007, 1996, 6046, 1012, 102]
+attention_mask: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+sentiment | Great service, I loved it. -> [{'label': 'POSITIVE', 'score': 0.9998772144317627}]
+
+sentiment | The product broke in a day. -> [{'label': 'POSITIVE', 'score': 0.9778138995170593}]
+
+sentiment | It is okay, nothing special. -> [{'label': 'NEGATIVE', 'score': 0.8290319442749023}]
+
+ner | Priya ordered a phone from Amazon in Chennai. -> [{'entity_group': 'PER', 'score': np.float32(0.83636475), 'word': 'Priya', 'start': 0, 'end': 5}, {'entity_group': 'ORG', 'score': np.float32(0.9980344), 'word': 'Amazon', 'start': 27, 'end': 33}, {'entity_group': 'LOC', 'score': np.float32(0.9986493), 'word': 'Chennai', 'start': 37, 'end': 44}]
+
+ner | Sundar Pichai is the CEO of Google. -> [{'entity_group': 'PER', 'score': np.float32(0.9952105), 'word': 'Sundar Pichai', 'start': 0, 'end': 13}, {'entity_group': 'ORG', 'score': np.float32(0.99892324), 'word': 'Google', 'start': 28, 'end': 34}]
+
+ner | Ravi visited the Samsung store in Bangalore. -> [{'entity_group': 'PER', 'score': np.float32(0.9930098), 'word': 'Ravi', 'start': 0, 'end': 4}, {'entity_group': 'ORG', 'score': np.float32(0.99790406), 'word': 'Samsung', 'start': 17, 'end': 24}, {'entity_group': 'LOC', 'score': np.float32(0.998524), 'word': 'Bangalore', 'start': 34, 'end': 43}]
